@@ -31,17 +31,4 @@ Perplexica is a next-generation, open-source search and knowledge engine designe
 
 ---
 
-## 🤝 Contribute & Connect
-Perplexica is open to all! We welcome contributors, testers, and users from around the world. Your feedback and ideas drive the project forward.
-
-- **Email:** general.trading.bot.2025@gmail.com
-- **Upwork:** [Hire us on Upwork](https://www.upwork.com/freelancers/~01ba3f34cefe1122d8)
-- **GitHub:** [GeneralTradingSarl](https://github.com/GeneralTradingSarl)
-
----
-
-> *Perplexica is brought to you by GeneralTradingSarl – building the tools of tomorrow, today.*
-
----
-
 **Star, share, and join the movement for open, intelligent search!** 
