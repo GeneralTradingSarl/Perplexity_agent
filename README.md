@@ -2,6 +2,8 @@
 
 ![Perplexica Preview](.assets/perplexica-preview.gif)
 
+> **Credit.** This repository is a self-hosted copy of [Perplexica](https://github.com/ItzCrazyKns/Perplexica) by ItzCrazyKns, released under the MIT License (see [LICENSE](LICENSE)). It is used as the knowledge module of [computer_Agent](https://github.com/GeneralTradingSarl/computer_Agent). All credit for the search engine goes to the upstream project.
+
 ## What is Perplexica?
 Perplexica is a next-generation, open-source search and knowledge engine designed to empower users and developers with fast, private, and intelligent information retrieval. Whether you're searching the web, your own data, or integrating AI-powered answers into your applications, Perplexica is your all-in-one solution.
 
